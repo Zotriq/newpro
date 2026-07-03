@@ -1,0 +1,199 @@
+/* Container Shell Resetting */
+.home {
+    min-height: 100vh;
+    background: #0f2b46; /* Deep Native Blue background from IMG_9274 */
+    padding: 20px 20px 110px 20px;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    box-sizing: border-box;
+    max-width: 500px;
+    margin: 0 auto;
+}
+
+/* Header Component Details */
+.home-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 15px;
+    margin-bottom: 20px;
+    padding: 0 4px;
+}
+
+.home-header h1 {
+    color: white;
+    font-size: 36px;
+    font-weight: 700;
+    margin: 0;
+}
+
+.menu-dot-btn {
+    background: rgba(255, 255, 255, 0.1);
+    color: white;
+    border: none;
+    width: 34px;
+    height: 34px;
+    border-radius: 50%;
+    font-size: 14px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* Vertical Stack Formatting */
+.city-list {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+}
+
+/* Native List Item Card Component Layout */
+.weather-card {
+    background: linear-gradient(135deg, #578cb3 0%, #75aed1 100%);
+    background-size: cover;
+    background-position: center;
+    border-radius: 20px;
+    padding: 16px 20px;
+    display: flex;
+    justify-content: space-between;
+    min-height: 115px;
+    box-sizing: border-box;
+    cursor: pointer;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+.weather-card:hover {
+    transform: scale(1.01);
+}
+
+/* Left Metadata Layout Column */
+.card-left {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    color: white;
+}
+
+.city-name {
+    font-size: 24px;
+    font-weight: 700;
+    margin: 0;
+    letter-spacing: -0.3px;
+}
+
+.city-time {
+    font-size: 13px;
+    font-weight: 500;
+    margin: 2px 0 0 0;
+    opacity: 0.95;
+}
+
+.condition-text {
+    font-size: 14px;
+    font-weight: 500;
+    margin: auto 0 0 0;
+    opacity: 0.9;
+}
+
+/* Right Metric Value Elements layout column */
+.card-right {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: flex-end;
+    color: white;
+}
+
+.card-temp {
+    font-size: 48px;
+    font-weight: 300;
+    line-height: 1;
+    margin-top: -2px;
+}
+
+.high-low-container {
+    display: flex;
+    gap: 8px;
+    font-size: 13px;
+    font-weight: 500;
+    opacity: 0.95;
+    margin-bottom: 2px;
+}
+
+/* Floating Bottom Search Wrapper Elements */
+.search-bar-fixed-wrapper {
+    position: fixed;
+    bottom: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 100%;
+    max-width: 500px;
+    background: linear-gradient(180deg, rgba(15, 43, 70, 0) 0%, #0f2b46 40%);
+    padding: 20px;
+    box-sizing: border-box;
+    z-index: 10;
+}
+
+.search-bar-bottom {
+    width: 100%;
+    height: 44px;
+    background: rgba(255, 255, 255, 0.08);
+    backdrop-filter: blur(20px);
+    -webkit-backdrop-filter: blur(20px);
+    border: 1px solid rgba(255, 255, 255, 0.05);
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 12px;
+    box-sizing: border-box;
+    color: #8fa1b2;
+    cursor: pointer;
+    transition: background 0.2s ease;
+}
+
+.search-bar-bottom:hover {
+    background: rgba(255, 255, 255, 0.14);
+}
+
+/* Update this specific section in your Home.css */
+
+.search-left-side {
+    display: flex;
+    align-items: center;
+    gap: 10px; /* Spacing between the search icon and text */
+}
+
+.search-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 16px;  /* Matches the compact iOS icon sizing */
+    height: 16px;
+}
+
+.search-icon img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    opacity: 0.6; /* Softens the color to match the placeholder text tone */
+}
+
+.search-text {
+    font-size: 15px;
+    font-weight: 400;
+    color: #8498a9;
+    line-height: 1;
+}
+
+/* Fluid edge view adjustment breakdown mappings for absolute responsive coverage */
+@media (max-width: 500px) {
+    .home {
+        width: 100%;
+        max-width: 100vw;
+    }
+    .search-bar-fixed-wrapper {
+        max-width: 100vw;
+    }
+}
